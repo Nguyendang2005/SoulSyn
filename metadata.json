@@ -1,0 +1,8 @@
+{
+  "name": "SoulSync - Không Gian Bình Yên Cho Sinh Viên",
+  "description": "Một không gian nhẹ nhàng, yên tĩnh dành riêng cho sinh viên để tìm lại sự minh mẫn và hỗ trợ cảm xúc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

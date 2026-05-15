@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap');
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Manrope", sans-serif;
+
+  --color-primary: #33628b;
+  --color-primary-hover: #285981;
+  --color-surface: #fbf9f4;
+  --color-surface-white: #ffffff;
+  --color-lavender: #e6e4f1;
+  --color-sage: #bdd0bc;
+  --color-on-surface: #1b1c19;
+  --color-on-surface-variant: #42474e;
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans;
+  }
+}
+
+.glass-nav {
+  @apply sticky top-0 z-50 backdrop-blur-xl bg-surface/80 border-b border-on-surface/5;
+}
+
+.pill-button {
+  @apply px-8 py-3 rounded-full font-semibold transition-all duration-300 active:scale-95;
+}
+
+.soul-card {
+  @apply bg-surface-white p-8 rounded-2xl shadow-[0_4px_24px_rgba(51,98,139,0.06)] transition-all duration-300 hover:shadow-[0_8px_32px_rgba(51,98,139,0.1)];
+}
+
+.markdown-body {
+  @apply leading-relaxed;
+}
